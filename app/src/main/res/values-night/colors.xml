@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sc_primary">#8B8CFF</color>
+    <color name="sc_on_primary">#10121C</color>
+    <color name="sc_primary_container">#2E2F5E</color>
+    <color name="sc_on_primary_container">#ECEEF8</color>
+    <color name="sc_secondary">#2EC4B6</color>
+    <color name="sc_on_secondary">#10121C</color>
+    <color name="sc_secondary_container">#14403D</color>
+    <color name="sc_on_secondary_container">#ECEEF8</color>
+    <color name="sc_amber">#FFB74D</color>
+    <color name="sc_on_amber">#10121C</color>
+    <color name="sc_background">#10121C</color>
+    <color name="sc_surface">#1A1D2E</color>
+    <color name="sc_surface_elevated">#232740</color>
+    <color name="sc_text_primary">#ECEEF8</color>
+    <color name="sc_text_secondary">#9AA0B8</color>
+    <color name="sc_divider">#2B2F48</color>
+    <color name="sc_error">#FF6B7A</color>
+    <color name="sc_on_error">#10121C</color>
+
+    <color name="accent_learn">#8B8CFF</color>
+    <color name="accent_flashcards">#2EC4B6</color>
+    <color name="accent_quizzes">#A98BF5</color>
+    <color name="accent_planner">#8B8CFF</color>
+    <color name="accent_reminders">#FFB74D</color>
+    <color name="accent_focus">#2EC4B6</color>
+    <color name="accent_achievements">#FFB74D</color>
+
+    <color name="sc_tint_indigo">#272845</color>
+    <color name="sc_tint_teal">#1B3330</color>
+    <color name="sc_tint_amber">#3A3020</color>
+    <color name="sc_tint_red">#43262A</color>
+
+    <color name="cat_far">#159D91</color>
+    <color name="cat_mid">#3B7DD8</color>
+    <color name="cat_soon">#F2A93B</color>
+    <color name="cat_urgent">#D64545</color>
+    <color name="sc_text_dark_on_amber">#20243A</color>
+
+    <color name="sc_card_stroke">#2A2F45</color>
+    <color name="sc_text_muted">#9AA3C0</color>
+    <color name="sc_chip_indigo_bg">#2B2D5E</color>
+    <color name="sc_chip_indigo_text">#B8BCFF</color>
+    <color name="sc_chip_green_bg">#173A33</color>
+    <color name="sc_chip_green_text">#7FD6B5</color>
+    <color name="sc_chip_amber_text">#FFB74D</color>
+    <color name="sc_chip_purple_bg">#35255E</color>
+    <color name="sc_chip_purple_text">#C4A8FF</color>
+    <color name="sc_chip_gray_bg">#262A40</color>
+    <color name="sc_chip_gray_text">#A9B0CA</color>
+    <color name="sc_soft_circle">#23264A</color>
+    <color name="sc_dash">#3A4060</color>
+    <color name="sc_star_off">#4A5070</color>
+    <color name="sc_button_dark_bg">#ECEEF8</color>
+    <color name="sc_button_dark_text">#10121C</color>
+</resources>

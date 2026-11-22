@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+
+        <!-- Left Orange Ribbon ("S" + Book Fold) -->
+        <path
+            android:pathData="M49,33 C39,25 27,31 30,43 C32,50 47,51 50,59 C53,68 45,76 38,76 M31,51 L31,64 L41,65"
+            android:strokeWidth="6.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="30"
+                    android:startY="26"
+                    android:endX="48"
+                    android:endY="78"
+                    android:type="linear">
+                    <item android:color="#F9BE6E" android:offset="0" />
+                    <item android:color="#EC7F5C" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Orange Inner Highlight -->
+        <path
+            android:pathData="M49,33 C39,25 27,31 30,43 C32,50 47,51 50,59 C53,68 45,76 38,76 M31,51 L31,64 L41,65"
+            android:strokeWidth="1.6"
+            android:strokeColor="#66FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Orange Bottom Dot -->
+        <path android:pathData="M24,76 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="29.5"
+                    android:startY="70.5"
+                    android:endX="29.5"
+                    android:endY="81.5"
+                    android:type="linear">
+                    <item android:color="#F9BE6E" android:offset="0" />
+                    <item android:color="#EC7F5C" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Right Teal Companion Figure (Arching Arm & Angled Torso/Leg) -->
+        <path
+            android:pathData="M62,31 C50,33 47,42 48,47 M70,39 L78,61 L63,68 L53,78"
+            android:strokeWidth="6.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="68"
+                    android:startY="24"
+                    android:endX="56"
+                    android:endY="80"
+                    android:type="linear">
+                    <item android:color="#8EDCC8" android:offset="0" />
+                    <item android:color="#2A9F95" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Teal Inner Highlight -->
+        <path
+            android:pathData="M62,31 C50,33 47,42 48,47 M70,39 L78,61 L63,68 L53,78"
+            android:strokeWidth="1.6"
+            android:strokeColor="#66FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Teal Top Head Dot -->
+        <path android:pathData="M64.5,27 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="70"
+                    android:startY="21.5"
+                    android:endX="70"
+                    android:endY="32.5"
+                    android:type="linear">
+                    <item android:color="#8EDCC8" android:offset="0" />
+                    <item android:color="#2A9F95" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+    </group>
+</vector>

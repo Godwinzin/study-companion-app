@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment" android:icon="@drawable/ic_home" android:title="@string/nav_home" />
+    <item android:id="@+id/learnFragment" android:icon="@drawable/ic_learn" android:title="@string/nav_learn" />
+    <item android:id="@+id/plannerFragment" android:icon="@drawable/ic_planner" android:title="@string/nav_planner" />
+    <item android:id="@+id/focusFragment" android:icon="@drawable/ic_focus" android:title="@string/nav_focus" />
+    <item android:id="@+id/progressFragment" android:icon="@drawable/ic_progress" android:title="@string/nav_progress" />
+</menu>

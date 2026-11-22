@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.studycompanion.ui.dashboard.HomeFragment"
+        android:label="@string/nav_home" />
+    <fragment android:id="@+id/learnFragment"
+        android:name="com.studycompanion.ui.learn.LearnHostFragment"
+        android:label="@string/nav_learn" />
+    <fragment android:id="@+id/plannerFragment"
+        android:name="com.studycompanion.ui.planner.PlannerHostFragment"
+        android:label="@string/nav_planner" />
+    <fragment android:id="@+id/focusFragment"
+        android:name="com.studycompanion.ui.focus.FocusFragment"
+        android:label="@string/nav_focus" />
+    <fragment android:id="@+id/progressFragment"
+        android:name="com.studycompanion.ui.progress.ProgressFragment"
+        android:label="@string/nav_progress" />
+    <fragment android:id="@+id/settingsFragment"
+        android:name="com.studycompanion.ui.settings.SettingsFragment"
+        android:label="@string/settings_title" />
+    <fragment android:id="@+id/subjectDetailFragment"
+        android:name="com.studycompanion.ui.learn.SubjectDetailFragment"
+        android:label="@string/subject_details">
+        <argument
+            android:name="subjectId"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/noteEditorFragment"
+        android:name="com.studycompanion.ui.notes.NoteEditorFragment"
+        android:label="@string/nav_notes">
+        <argument
+            android:name="noteId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/flashcardReviewFragment"
+        android:name="com.studycompanion.ui.flashcards.ReviewFragment"
+        android:label="@string/review_title">
+        <argument
+            android:name="subjectId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/quizDetailFragment"
+        android:name="com.studycompanion.ui.quiz.QuizDetailFragment"
+        android:label="@string/tab_quizzes">
+        <argument
+            android:name="quizId"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/quizTakeFragment"
+        android:name="com.studycompanion.ui.quiz.QuizTakeFragment"
+        android:label="@string/quiz_take_title">
+        <argument
+            android:name="quizId"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/notificationsFragment"
+        android:name="com.studycompanion.ui.notifications.NotificationsFragment"
+        android:label="@string/notifications_title" />
+</navigation>

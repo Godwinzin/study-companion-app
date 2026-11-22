@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/note_editor_title" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/subjectLayout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:hint="@string/subject_label"
+        app:boxCornerRadiusBottomEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusTopStart="16dp"
+        app:startIconDrawable="@drawable/ic_book_small">
+
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/subjectInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <EditText
+        android:id="@+id/titleInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@null"
+        android:fontFamily="@font/poppins_semibold"
+        android:hint="@string/note_title_hint"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences"
+        android:maxLines="2"
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="6dp"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/colorOnSurfaceVariant"
+        android:textSize="24sp" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/tagGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:visibility="gone" />
+
+    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+        android:id="@+id/tagInput"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_field_rounded"
+        android:completionThreshold="1"
+        android:gravity="center_vertical"
+        android:hint="@string/note_add_tag_hint"
+        android:imeOptions="actionDone"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/colorOnSurfaceVariant"
+        android:textSize="16sp" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.studycompanion.ui.notes.RichEditText
+            android:id="@+id/bodyInput"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="top|start"
+            android:hint="@string/note_body_hint"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textCapSentences"
+            android:lineSpacingMultiplier="1.2"
+            android:paddingStart="20dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="16dp"
+            android:saveEnabled="false"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:textSize="16sp" />
+    </FrameLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@drawable/bg_divider_line" />
+
+    <HorizontalScrollView
+        android:id="@+id/formatBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtBold"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="B"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtItalic"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="I"
+                android:textStyle="italic" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtUnderline"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="U" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtStrike"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="S" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtHeading"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="H" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtColor"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="Color" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtHighlight"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="Mark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtBullet"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="List" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtNumber"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="1." />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/fmtCode"
+                style="@style/Widget.StudyCompanion.FormatButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:text="Code"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>
