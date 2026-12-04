@@ -24,7 +24,6 @@ class MainActivity : AppCompatActivity() {
 
     @Inject lateinit var plannerFocus: PlannerFocus
     @Inject lateinit var inbox: NotificationInboxRepository
-
     private lateinit var binding: ActivityMainBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {

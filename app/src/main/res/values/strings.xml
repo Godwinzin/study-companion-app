@@ -543,4 +543,37 @@
     <string name="notification_inbox_text">Time for your reminder</string>
     <string name="notification_session_text">Time for your study session. Tap to open Study Companion</string>
     <string name="notification_session_inbox_text">Time for your study session</string>
+
+    <string-array name="ai_progress_quiz">
+        <item>Getting your request ready</item>
+        <item>Reading through your material</item>
+        <item>Thinking up good questions</item>
+        <item>Writing the answer choices</item>
+        <item>Checking that the answers are right</item>
+        <item>Taking a little longer than usual, thanks for your patience</item>
+    </string-array>
+
+    <string-array name="ai_progress_flashcards">
+        <item>Getting your request ready</item>
+        <item>Reading through your material</item>
+        <item>Picking out the key ideas</item>
+        <item>Writing your flashcards</item>
+        <item>Taking a little longer than usual, thanks for your patience</item>
+    </string-array>
+
+    <string-array name="ai_progress_summary">
+        <item>Getting your notes ready</item>
+        <item>Reading through them carefully</item>
+        <item>Picking out the main points</item>
+        <item>Writing your summary</item>
+        <item>Taking a little longer than usual, thanks for your patience</item>
+    </string-array>
+    <string name="ai_error_offline">You are offline. The AI tools need an internet connection. Everything else in the app still works.</string>
+    <string name="ai_error_timeout">That took too long. Check your connection and try again.</string>
+    <string name="ai_error_unauthorized">The AI service is not set up correctly for this app.</string>
+    <string name="ai_error_rate_limited">You are going a little fast. Wait a minute and try again.</string>
+    <string name="ai_error_server">The AI is busy right now. Please try again in a little while.</string>
+    <string name="ai_error_unknown">Something went wrong. Please try again.</string>
+    <string name="ai_banner_offline">No internet connection</string>
+    <string name="action_try_again">Try again</string>
 </resources>
