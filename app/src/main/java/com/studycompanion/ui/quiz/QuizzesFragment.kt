@@ -38,7 +38,7 @@ class QuizzesFragment : Fragment(R.layout.fragment_quizzes) {
             onMore = { item -> showOptions(item) }
         )
         binding.quizRecycler.adapter = adapter
-        binding.addQuizFab.setOnClickListener { showForm(null) }
+        binding.addQuizFab.setOnClickListener { showNewQuizChoice() }
 
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
@@ -71,6 +71,20 @@ class QuizzesFragment : Fragment(R.layout.fragment_quizzes) {
                 else viewModel.update(existing.quiz, title, subjectId)
             }
         }
+    }
+
+    private fun showNewQuizChoice() {
+        val labels = arrayOf(
+            getString(R.string.quiz_new_choice_empty),
+            getString(R.string.quiz_new_choice_ai)
+        )
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.quiz_new)
+            .setItems(labels) { _, which ->
+                if (which == 0) showForm(null)
+                else findNavController().navigate(R.id.quizGenerateFragment, bundleOf("quizId" to 0L))
+            }
+            .show()
     }
 
     private fun showOptions(item: QuizItem) {

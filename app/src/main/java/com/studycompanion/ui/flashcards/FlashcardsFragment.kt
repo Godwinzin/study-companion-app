@@ -39,7 +39,7 @@ class FlashcardsFragment : Fragment(R.layout.fragment_flashcards) {
 
         val adapter = FlashcardAdapter { item -> showOptions(item) }
         binding.cardsRecycler.adapter = adapter
-        binding.addCardFab.setOnClickListener { showCardForm(null) }
+        binding.addCardFab.setOnClickListener { showAddChoice() }
         binding.startReviewButton.setOnClickListener { startReview() }
 
         viewLifecycleOwner.lifecycleScope.launch {
@@ -137,6 +137,23 @@ class FlashcardsFragment : Fragment(R.layout.fragment_flashcards) {
                 else viewModel.update(existing.card, front, back, subjectId)
             }
         }
+    }
+
+    private fun showAddChoice() {
+        val labels = arrayOf(
+            getString(R.string.card_add_choice_manual),
+            getString(R.string.quiz_new_choice_ai)
+        )
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.card_add)
+            .setItems(labels) { _, which ->
+                if (which == 0) showCardForm(null)
+                else findNavController().navigate(
+                    R.id.flashcardGenerateFragment,
+                    bundleOf("subjectId" to (selectedSubjectId ?: 0L))
+                )
+            }
+            .show()
     }
 
     override fun onDestroyView() {

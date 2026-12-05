@@ -576,4 +576,50 @@
     <string name="ai_error_unknown">Something went wrong. Please try again.</string>
     <string name="ai_banner_offline">No internet connection</string>
     <string name="action_try_again">Try again</string>
+
+    <string name="quiz_generate_title">Generate with AI</string>
+    <string name="quiz_generate_intro">Describe a topic, paste some text, or both. The AI writes the questions and you check them before anything is saved.</string>
+    <string name="quiz_generate_name_hint">Quiz name (optional)</string>
+    <string name="quiz_generate_topic_hint">Topic</string>
+    <string name="quiz_generate_notes_hint">Paste your notes or any text</string>
+    <string name="quiz_generate_count_label">Number of questions</string>
+    <string name="quiz_generate_button">Generate questions</string>
+    <string name="quiz_generate_need_material">Enter a topic or paste some text</string>
+    <string name="quiz_generate_review_hint">Check every question before saving. The AI can make mistakes. Tap a question to edit it, or use the bin to remove it.</string>
+    <string name="quiz_generate_none_left">No questions left. Start over to generate again.</string>
+    <string name="quiz_generate_again">Start over</string>
+    <string name="quiz_generate_edit_request">Change request</string>
+    <string name="quiz_generate_default_title">AI quiz</string>
+    <string name="quiz_generate_discard_title">Discard these questions?</string>
+    <string name="quiz_generate_discard_message">They have not been saved yet.</string>
+    <string name="quiz_generate_discard">Discard</string>
+    <string name="quiz_new_choice_empty">Create an empty quiz</string>
+    <string name="quiz_new_choice_ai">Generate with AI</string>
+    <plurals name="quiz_generate_save">
+        <item quantity="one">Save %d question</item>
+        <item quantity="other">Save %d questions</item>
+    </plurals>
+
+    <string name="quiz_add_choice_manual">Add a question yourself</string>
+    <string name="quiz_generate_pick_note">Use one of my notes</string>
+    <string name="quiz_generate_no_notes">You have no notes with text yet</string>
+    <string name="quiz_generate_note_untitled">Untitled note</string>
+    <string name="quiz_generate_note_truncated">This note is long, so only the first %1$d characters will be used</string>
+
+    <string name="card_generate_title">Generate flashcards</string>
+    <string name="card_generate_intro">Describe a topic, paste some text, or both. The AI writes the flashcards and you check them before anything is saved.</string>
+    <string name="card_generate_count_label">Number of flashcards</string>
+    <string name="card_generate_button">Generate flashcards</string>
+    <string name="card_generate_review_hint">Check every card before saving. The AI can make mistakes. Tap a card to edit it, or use the bin to remove it.</string>
+    <string name="card_generate_none_left">No cards left. Start over to generate again.</string>
+    <string name="card_generate_discard_title">Discard these cards?</string>
+    <string name="card_add_choice_manual">Add a card yourself</string>
+    <plurals name="card_generate_save">
+        <item quantity="one">Save %d card</item>
+        <item quantity="other">Save %d cards</item>
+    </plurals>
+    <plurals name="card_generate_saved">
+        <item quantity="one">%d card added</item>
+        <item quantity="other">%d cards added</item>
+    </plurals>
 </resources>

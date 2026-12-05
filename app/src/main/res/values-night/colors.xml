@@ -54,4 +54,10 @@
     <color name="sc_star_off">#4A5070</color>
     <color name="sc_button_dark_bg">#ECEEF8</color>
     <color name="sc_button_dark_text">#10121C</color>
+
+    <color name="sc_loader_1">#B8BCFF</color>
+    <color name="sc_loader_2">#7FD6B5</color>
+    <color name="sc_loader_3">#FDBA74</color>
+    <color name="sc_loader_4">#C4B5FD</color>
+    <color name="sc_skeleton">#323752</color>
 </resources>

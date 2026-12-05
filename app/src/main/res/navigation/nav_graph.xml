@@ -62,4 +62,20 @@
     <fragment android:id="@+id/notificationsFragment"
         android:name="com.studycompanion.ui.notifications.NotificationsFragment"
         android:label="@string/notifications_title" />
+    <fragment android:id="@+id/quizGenerateFragment"
+        android:name="com.studycompanion.ui.quiz.QuizGenerateFragment"
+        android:label="@string/quiz_generate_title">
+        <argument
+            android:name="quizId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment android:id="@+id/flashcardGenerateFragment"
+        android:name="com.studycompanion.ui.flashcards.FlashcardGenerateFragment"
+        android:label="@string/card_generate_title">
+        <argument
+            android:name="subjectId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
 </navigation>

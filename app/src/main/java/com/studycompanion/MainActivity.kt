@@ -52,6 +52,8 @@ class MainActivity : AppCompatActivity() {
                 destination.id != R.id.noteEditorFragment &&
                 destination.id != R.id.flashcardReviewFragment &&
                 destination.id != R.id.quizTakeFragment &&
+                destination.id != R.id.quizGenerateFragment &&
+                destination.id != R.id.flashcardGenerateFragment &&
                 destination.id != R.id.notificationsFragment
         }
 
