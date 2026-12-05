@@ -27,6 +27,7 @@ import com.studycompanion.data.local.entities.TagEntity
 import com.studycompanion.data.local.dao.FlashcardDao
 import com.studycompanion.data.local.dao.CountdownDao
 import com.studycompanion.data.local.dao.QuizDao
+import com.studycompanion.data.local.dao.DocumentDao
 import com.studycompanion.data.local.dao.AppNotificationDao
 import com.studycompanion.data.local.entities.AppNotificationEntity
 import com.studycompanion.data.local.entities.QuizAttemptEntity
@@ -34,6 +35,7 @@ import com.studycompanion.data.local.entities.QuizEntity
 import com.studycompanion.data.local.entities.QuizQuestionEntity
 import com.studycompanion.data.local.entities.CountdownEntity
 import com.studycompanion.data.local.entities.FlashcardEntity
+import com.studycompanion.data.local.entities.DocumentEntity
 
 
 @Database(
@@ -54,9 +56,10 @@ import com.studycompanion.data.local.entities.FlashcardEntity
         QuizEntity::class,
         QuizQuestionEntity::class,
         QuizAttemptEntity::class,
-        AppNotificationEntity::class
+        AppNotificationEntity::class,
+        DocumentEntity::class,
     ],
-    version = 15,
+    version = 16,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -75,4 +78,5 @@ abstract class StudyDatabase : RoomDatabase() {
     abstract fun countdownDao(): CountdownDao
     abstract fun quizDao(): QuizDao
     abstract fun appNotificationDao(): AppNotificationDao
+    abstract fun documentDao(): DocumentDao
 }

@@ -10,8 +10,10 @@
         style="@style/Widget.StudyCompanion.TabLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:tabGravity="fill"
-        app:tabMode="auto" />
+        app:tabMode="scrollable"
+        app:tabGravity="start"
+        app:tabPaddingEnd="12dp"
+        app:tabPaddingStart="12dp" />
 
     <View
         android:layout_width="match_parent"

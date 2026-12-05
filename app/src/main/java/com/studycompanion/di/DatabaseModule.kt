@@ -37,6 +37,8 @@ import com.studycompanion.data.local.MIGRATION_14_15
 import com.studycompanion.data.local.dao.AppNotificationDao
 import com.studycompanion.data.local.dao.QuizDao
 import com.studycompanion.data.local.dao.CountdownDao
+import com.studycompanion.data.local.MIGRATION_15_16
+import com.studycompanion.data.local.dao.DocumentDao
 
 @Module
 @InstallIn(SingletonComponent::class)
@@ -47,7 +49,8 @@ object DatabaseModule {
     fun provideDatabase(@ApplicationContext context: Context): StudyDatabase =
         Room.databaseBuilder(context, StudyDatabase::class.java, "study_companion.db")
             .addMigrations(
-                MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10, MIGRATION_10_11, MIGRATION_11_12, MIGRATION_12_13, MIGRATION_13_14, MIGRATION_14_15
+                MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10, MIGRATION_10_11,
+                MIGRATION_11_12, MIGRATION_12_13, MIGRATION_13_14, MIGRATION_14_15,MIGRATION_15_16
             )
             .build()
 
@@ -65,4 +68,5 @@ object DatabaseModule {
     @Provides fun provideCountdownDao(db: StudyDatabase): CountdownDao = db.countdownDao()
     @Provides fun provideQuizDao(db: StudyDatabase): QuizDao = db.quizDao()
     @Provides fun provideAppNotificationDao(db: StudyDatabase): AppNotificationDao = db.appNotificationDao()
+    @Provides fun provideDocumentDao(db: StudyDatabase): DocumentDao = db.documentDao()
 }

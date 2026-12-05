@@ -298,3 +298,28 @@ val MIGRATION_14_15 = object : Migration(14, 15) {
         db.execSQL("ALTER TABLE `app_notifications` ADD COLUMN `systemId` INTEGER NOT NULL DEFAULT 0")
     }
 }
+
+/** Version 15 -> 16: documents the user adds. */
+val MIGRATION_15_16 = object : Migration(15, 16) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `documents` (
+                `id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                `subjectId` INTEGER,
+                `title` TEXT NOT NULL,
+                `fileName` TEXT NOT NULL,
+                `mimeType` TEXT NOT NULL,
+                `sizeBytes` INTEGER NOT NULL,
+                `storedName` TEXT NOT NULL,
+                `textStatus` INTEGER NOT NULL,
+                `charCount` INTEGER NOT NULL,
+                `pageCount` INTEGER NOT NULL,
+                `createdAt` INTEGER NOT NULL,
+                `updatedAt` INTEGER NOT NULL,
+                `isDeleted` INTEGER NOT NULL
+            )
+            """.trimIndent()
+        )
+    }
+}

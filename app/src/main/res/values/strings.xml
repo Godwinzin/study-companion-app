@@ -622,4 +622,24 @@
         <item quantity="one">%d card added</item>
         <item quantity="other">%d cards added</item>
     </plurals>
+
+    <string name="tab_documents">Documents</string>
+    <string name="doc_add">Add document</string>
+    <string name="doc_add_title">New document</string>
+    <string name="doc_edit">Edit details</string>
+    <string name="doc_open">Open</string>
+    <string name="doc_delete">Delete document</string>
+    <string name="doc_delete_message">The document will be removed from this app. The original file on your phone is not touched.</string>
+    <string name="doc_title_hint">Document name</string>
+    <string name="doc_more">More options</string>
+    <string name="doc_empty_title">No documents yet</string>
+    <string name="doc_empty_message">Add PDF or Word files for your subjects. Later you will be able to make quizzes and flashcards from them.</string>
+    <string name="doc_no_match">No documents in this subject yet.</string>
+    <string name="doc_meta">%1$s · %2$s</string>
+    <string name="doc_added">Document added</string>
+    <string name="doc_error_unsupported">Only PDF and Word (.docx) files are supported</string>
+    <string name="doc_error_too_large">That file is too large. The limit is 25 MB.</string>
+    <string name="doc_error_failed">Could not add that file. Please try again.</string>
+    <string name="doc_error_no_app">No app on this phone can open this kind of file</string>
+    <string name="doc_error_missing">This file is no longer stored in the app</string>
 </resources>
